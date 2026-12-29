@@ -398,3 +398,60 @@ h1 {
     padding: 8px 16px;
   }
 }
+@media (max-width: 600px) {
+  .App {
+    padding: 15[x 10px;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  .task-form {
+    flex-direction: column;
+    aling-items: stretch;
+  }
+
+  #inp {
+    width: 100%;
+    margin-top: 0;
+  }
+
+  #inp input {
+    width: auto;
+    min-width: 0;
+    padding: 0.9rem 1rem;
+  }
+
+  #inp button {
+    width: auto;
+    margin-bottom: 0;
+    white-space: nowrap;
+  }
+
+  #btns {
+    flex-direction: column;
+  }
+
+  #btns select {
+    width: 100%;
+  }
+
+  .task-list li,
+  .task-item,
+  .history-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    text-align: left;
+  }
+
+  .task-history {
+    padding: o.8rem;
+    text-align: left;
+  }
+
+  .clear-btn {
+    width: 100%;
+  }
+}

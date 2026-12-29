@@ -495,3 +495,8 @@ body,
     white-space: nowrap;
   }
 }
+@media (max-width: 600px) {
+  #inp {
+    margin-top: 16px;
+  }
+}

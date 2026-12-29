@@ -400,7 +400,7 @@ h1 {
 }
 @media (max-width: 600px) {
   .App {
-    padding: 15[x 10px;
+    padding: 15px 10px;
   }
 
   h1 {
@@ -409,7 +409,7 @@ h1 {
 
   .task-form {
     flex-direction: column;
-    aling-items: stretch;
+    align-items: stretch;
   }
 
   #inp {
@@ -455,7 +455,9 @@ h1 {
     width: 100%;
   }
 }
-html, body, #root {
+html,
+body,
+#root {
   background-color: black;
   min-height: 100vh;
 }

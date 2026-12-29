@@ -455,3 +455,41 @@ h1 {
     width: 100%;
   }
 }
+html, body, #root {
+  background-color: black;
+  min-height: 100vh;
+}
+
+.App {
+  min-height: 100vh;
+}
+
+@media (max-width: 600px) {
+  #btns {
+    width: 100%;
+    align-items: stretch;
+  }
+
+  #btns select {
+    width: 100%;
+  }
+
+  #inp {
+    display: flex;
+    width: 100%;
+  }
+
+  #inp input {
+    flex: 1;
+    min-width: 0;
+    width: auto;
+    padding: 0.9rem 0.8rem;
+  }
+
+  #inp button {
+    flex-shrink: 0;
+    width: auto;
+    padding: 0.9rem 0.8rem;
+    white-space: nowrap;
+  }
+}
